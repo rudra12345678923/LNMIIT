@@ -1,0 +1,1701 @@
+{
+ "source": "LNMIIT Faculty Directory (lnmiit.ac.in/faculty-list), shared by Rudra on 2026-11-23",
+ "faculty": [
+  {
+   "id": "mohan-krishen-kadalbajoo",
+   "name": "Mohan Krishen Kadalbajoo",
+   "designation": "Distinguished Professor",
+   "department": "Mathematics",
+   "dept": "MATH",
+   "areas": [
+    "Direct Elliptic Solvers",
+    "Numerical methods with analysis of Singular Boundary Value Problems",
+    "Finite Difference",
+    "Boundary Elements",
+    "Spline Collocation",
+    "Fitted operator/mesh methods for singularly perturbation problems in ODEs",
+    "PDEs, and DDEs",
+    "Parallel algorithms",
+    "Computational Finance and option pricing"
+   ]
+  },
+  {
+   "id": "ajit-patel",
+   "name": "Ajit Patel",
+   "designation": "Professor",
+   "department": "Mathematics",
+   "dept": "MATH",
+   "areas": [
+    "Numerical Analysis",
+    "Partial Differential Equations",
+    "Numerical Solution to Partial Differential Equations",
+    "Finite Difference Methods",
+    "Finite Element Methods",
+    "Primal Hybrid Methods",
+    "Domain Decomposition Method"
+   ]
+  },
+  {
+   "id": "vikas-gupta",
+   "name": "Vikas Gupta",
+   "designation": "Professor",
+   "department": "Mathematics",
+   "dept": "MATH",
+   "areas": [
+    "Numerical analysis",
+    "Computational ODE and PDEs",
+    "Singularly perturbed problems",
+    "B-spline collocation",
+    "Higher order FDM",
+    "Operational matrix methods",
+    "Semi-analytical methods",
+    "Boundary and interior layers",
+    "Layer adapted meshes",
+    "Fractional differential Equations",
+    "Mathematical and Computational Finance"
+   ]
+  },
+  {
+   "id": "pratibha-garg",
+   "name": "Pratibha Garg",
+   "designation": "Associate Professor",
+   "department": "Mathematics",
+   "dept": "MATH",
+   "areas": [
+    "Topology and Function Spaces"
+   ]
+  },
+  {
+   "id": "manish-garg",
+   "name": "Manish Garg",
+   "designation": "Associate Professor",
+   "department": "Mathematics",
+   "dept": "MATH",
+   "areas": [
+    "Cryptography",
+    "Boolean Function",
+    "Lattice-based Cryptography",
+    "Finite Field"
+   ]
+  },
+  {
+   "id": "harsh-chandrakant-trivedi",
+   "name": "Harsh Chandrakant Trivedi",
+   "designation": "Associate Professor",
+   "department": "Mathematics",
+   "dept": "MATH",
+   "areas": [
+    "Multivariable Operator Theory",
+    "Operator Algebras"
+   ]
+  },
+  {
+   "id": "sunil-kumar-gauttam",
+   "name": "Sunil Kumar Gauttam",
+   "designation": "Associate Professor",
+   "department": "Mathematics",
+   "dept": "MATH",
+   "areas": [
+    "Stochastic Control",
+    "Probability Theory"
+   ]
+  },
+  {
+   "id": "sudipto-chowdhury",
+   "name": "Sudipto Chowdhury",
+   "designation": "Associate Professor",
+   "department": "Mathematics",
+   "dept": "MATH",
+   "areas": [
+    "Finite Element Methods",
+    "Optimal Control Problems"
+   ]
+  },
+  {
+   "id": "dishari-chaudhuri",
+   "name": "Dishari Chaudhuri",
+   "designation": "Associate Professor",
+   "department": "Mathematics",
+   "dept": "MATH",
+   "areas": [
+    "Algebra",
+    "Number Theory",
+    "Coding Theory"
+   ]
+  },
+  {
+   "id": "ratan-kumar-giri",
+   "name": "Ratan Kumar Giri",
+   "designation": "Associate Professor",
+   "department": "Mathematics",
+   "dept": "MATH",
+   "areas": [
+    "Mathematical Analysis: nonlinear elliptic and parabolic PDEs"
+   ]
+  },
+  {
+   "id": "ashish-mishra",
+   "name": "Ashish Mishra",
+   "designation": "Associate Professor",
+   "department": "Mathematics",
+   "dept": "MATH",
+   "areas": [
+    "Representation theory of finite groups",
+    "Partition algebras and their subalgebras"
+   ]
+  },
+  {
+   "id": "akansha",
+   "name": "Akansha",
+   "designation": "Assistant Professor",
+   "department": "Mathematics",
+   "dept": "MATH",
+   "areas": []
+  },
+  {
+   "id": "sunil-pandey",
+   "name": "Sunil Pandey",
+   "designation": "Professor",
+   "department": "Mechanical-Mechatronics Engineering",
+   "dept": "MME",
+   "areas": [
+    "Welding and Joining Technology",
+    "Manufacturing Technology",
+    "Industrial Safety",
+    "Process Planning",
+    "Unconventional Machining Processes"
+   ]
+  },
+  {
+   "id": "kamal-kishore-khatri",
+   "name": "Kamal Kishore Khatri",
+   "designation": "Professor",
+   "department": "Mechanical-Mechatronics Engineering",
+   "dept": "MME",
+   "areas": [
+    "Alternate fuels",
+    "Renewable energy",
+    "Waste water treatment technologies",
+    "Solid waste management",
+    "IC Engines",
+    "Green charcoal production"
+   ]
+  },
+  {
+   "id": "vikram-sharma",
+   "name": "Vikram Sharma",
+   "designation": "Professor",
+   "department": "Mechanical-Mechatronics Engineering",
+   "dept": "MME",
+   "areas": [
+    "Automobile Supply Chain Management",
+    "Lean Manufacturing",
+    "CAD/CAM"
+   ]
+  },
+  {
+   "id": "ashok-kumar-dargar",
+   "name": "Ashok Kumar Dargar",
+   "designation": "Associate Professor",
+   "department": "Mechanical-Mechatronics Engineering",
+   "dept": "MME",
+   "areas": [
+    "Micro Machining",
+    "Multi-objective Optimisation",
+    "Synthesis and Analysis of Mechanisms",
+    "Hybrid Machining"
+   ]
+  },
+  {
+   "id": "manoj-kumar",
+   "name": "Manoj Kumar",
+   "designation": "Associate Professor",
+   "department": "Mechanical-Mechatronics Engineering",
+   "dept": "MME",
+   "areas": [
+    "Manufacturing Technology",
+    "Welding Processes and Consumables",
+    "Welding Metallurgy",
+    "Metal 3D Printing",
+    "Welding Fluxes",
+    "Recycling"
+   ]
+  },
+  {
+   "id": "deepak-rajendra-unune",
+   "name": "Deepak Rajendra Unune",
+   "designation": "Associate Professor",
+   "department": "Mechanical-Mechatronics Engineering",
+   "dept": "MME",
+   "areas": [
+    "Electrical Discharge Machining",
+    "CNC Machining",
+    "Hybrid Machining",
+    "Sustainable Machining"
+   ]
+  },
+  {
+   "id": "mohit-makkar",
+   "name": "Mohit Makkar",
+   "designation": "Associate Professor",
+   "department": "Mechanical-Mechatronics Engineering",
+   "dept": "MME",
+   "areas": [
+    "Robotics",
+    "Modeling and Simulation of Complex Systems",
+    "Automation"
+   ]
+  },
+  {
+   "id": "servesh-kumar-agnihotri",
+   "name": "Servesh Kumar Agnihotri",
+   "designation": "Associate Professor",
+   "department": "Mechanical-Mechatronics Engineering",
+   "dept": "MME",
+   "areas": [
+    "Fracture Mechanics",
+    "Experimental Solid Mechanics",
+    "Functionally Graded Composites"
+   ]
+  },
+  {
+   "id": "vikas-sharma",
+   "name": "Vikas Sharma",
+   "designation": "Associate Professor",
+   "department": "Mechanical-Mechatronics Engineering",
+   "dept": "MME",
+   "areas": [
+    "Gears and Bearings",
+    "Vibrations",
+    "Condition Monitoring",
+    "Fault Diagnosis",
+    "Signal Processing Techniques"
+   ]
+  },
+  {
+   "id": "atul-mishra",
+   "name": "Atul Mishra",
+   "designation": "Associate Professor",
+   "department": "Mechanical-Mechatronics Engineering",
+   "dept": "MME",
+   "areas": [
+    "Industrial and Mobile Robotics",
+    "Production Planning and Control",
+    "AI in Manufacturing"
+   ]
+  },
+  {
+   "id": "praveen-kr-sharma",
+   "name": "Praveen Kr. Sharma",
+   "designation": "Assistant Professor",
+   "department": "Mechanical-Mechatronics Engineering",
+   "dept": "MME",
+   "areas": [
+    "Thermo-fluids",
+    "Fluid-structure Interaction",
+    "Multiphase Flows",
+    "Viscous Fluid Flows",
+    "Computational Fluid Dynamics"
+   ]
+  },
+  {
+   "id": "chhail-bihari-soni",
+   "name": "Chhail Bihari Soni",
+   "designation": "Assistant Professor",
+   "department": "Mechanical-Mechatronics Engineering",
+   "dept": "MME",
+   "areas": [
+    "Energy Storage",
+    "Batteries",
+    "Supercapacitors",
+    "Thermal Management",
+    "Waste-to-Energy"
+   ]
+  },
+  {
+   "id": "ganesh-datt-sharma",
+   "name": "Ganesh Datt Sharma",
+   "designation": "Emeritus Professor",
+   "department": "Physics",
+   "dept": "PHY",
+   "areas": []
+  },
+  {
+   "id": "anupam-singh",
+   "name": "Anupam Singh",
+   "designation": "Professor",
+   "department": "Physics",
+   "dept": "PHY",
+   "areas": [
+    "High Energy Physics",
+    "Cosmology"
+   ]
+  },
+  {
+   "id": "somnath-biswas",
+   "name": "Somnath Biswas",
+   "designation": "Professor",
+   "department": "Physics",
+   "dept": "PHY",
+   "areas": []
+  },
+  {
+   "id": "ashok-garai",
+   "name": "Ashok Garai",
+   "designation": "Associate Professor",
+   "department": "Physics",
+   "dept": "PHY",
+   "areas": [
+    "Statistical Mechanics applied to biological systems",
+    "Theoretical and Computational Biophysics",
+    "Molecular Motors",
+    "Genetic Motifs",
+    "Single Molecule Biophysics",
+    "DNA Nano-mechanics"
+   ]
+  },
+  {
+   "id": "subhayan-biswas",
+   "name": "Subhayan Biswas",
+   "designation": "Associate Professor",
+   "department": "Physics",
+   "dept": "PHY",
+   "areas": [
+    "Nanomaterials",
+    "Third Generation Solar Cells"
+   ]
+  },
+  {
+   "id": "amit-neogi",
+   "name": "Amit Neogi",
+   "designation": "Associate Professor",
+   "department": "Physics",
+   "dept": "PHY",
+   "areas": []
+  },
+  {
+   "id": "anjishnu-sarkar",
+   "name": "Anjishnu Sarkar",
+   "designation": "Associate Professor",
+   "department": "Physics",
+   "dept": "PHY",
+   "areas": [
+    "Cosmology",
+    "Particle Physics"
+   ]
+  },
+  {
+   "id": "manish-kumar-singh",
+   "name": "Manish Kumar Singh",
+   "designation": "Associate Professor",
+   "department": "Physics",
+   "dept": "PHY",
+   "areas": []
+  },
+  {
+   "id": "nabyendu-das",
+   "name": "Nabyendu Das",
+   "designation": "Associate Professor",
+   "department": "Physics",
+   "dept": "PHY",
+   "areas": []
+  },
+  {
+   "id": "pomita-ghoshal",
+   "name": "Pomita Ghoshal",
+   "designation": "Associate Professor",
+   "department": "Physics",
+   "dept": "PHY",
+   "areas": [
+    "Particle Physics"
+   ]
+  },
+  {
+   "id": "rakesh-tibrewala",
+   "name": "Rakesh Tibrewala",
+   "designation": "Associate Professor",
+   "department": "Physics",
+   "dept": "PHY",
+   "areas": []
+  },
+  {
+   "id": "ravi-prakash-gorthi",
+   "name": "Ravi Prakash Gorthi",
+   "designation": "Emeritus Professor",
+   "department": "Artificial Intelligence and Data Science",
+   "dept": "AIDS",
+   "areas": [
+    "Model Based Software Engineering",
+    "Intelligent Software Agents",
+    "Human-Computer Interaction",
+    "Authoring and Teaching Systems"
+   ]
+  },
+  {
+   "id": "sarada-p-samantaray",
+   "name": "Sarada P. Samantaray",
+   "designation": "Professor of Practice",
+   "department": "Artificial Intelligence and Data Science",
+   "dept": "AIDS",
+   "areas": [
+    "Fundamental research in Artificial Intelligence and Data Science",
+    "finance",
+    "color technology",
+    "algorithm",
+    "fundamental computer science"
+   ]
+  },
+  {
+   "id": "gopalan-oppilliappan",
+   "name": "Gopalan Oppilliappan",
+   "designation": "Professor of Practice - On Contract",
+   "department": "Artificial Intelligence and Data Science",
+   "dept": "AIDS",
+   "areas": []
+  },
+  {
+   "id": "rashmi-ranjan-mishra",
+   "name": "Rashmi Ranjan Mishra",
+   "designation": "Professor - On Contract",
+   "department": "Artificial Intelligence and Data Science",
+   "dept": "AIDS",
+   "areas": [
+    "Foundations of Quantum Mechanics",
+    "Quantum Computing and Information"
+   ]
+  },
+  {
+   "id": "mahendra-prasad",
+   "name": "Mahendra Prasad",
+   "designation": "Assistant Professor",
+   "department": "Artificial Intelligence and Data Science",
+   "dept": "AIDS",
+   "areas": [
+    "Machine Learning",
+    "Intrusion Detection Systems",
+    "Network Security",
+    "IoT Security"
+   ]
+  },
+  {
+   "id": "saquib-mazhar",
+   "name": "Saquib Mazhar",
+   "designation": "Assistant Professor",
+   "department": "Artificial Intelligence and Data Science",
+   "dept": "AIDS",
+   "areas": [
+    "Computer Vision",
+    "Image Processing",
+    "AI in Healthcare",
+    "Generative AI"
+   ]
+  },
+  {
+   "id": "anandarup-roy",
+   "name": "Anandarup Roy",
+   "designation": "Assistant Professor",
+   "department": "Artificial Intelligence and Data Science",
+   "dept": "AIDS",
+   "areas": []
+  },
+  {
+   "id": "divyanshu-awasthi",
+   "name": "Divyanshu Awasthi",
+   "designation": "Assistant Professor",
+   "department": "Artificial Intelligence and Data Science",
+   "dept": "AIDS",
+   "areas": [
+    "Data Hiding Techniques",
+    "Multimedia Security",
+    "Image Processing",
+    "Cryptography",
+    "Deep Learning"
+   ]
+  },
+  {
+   "id": "amit-kumar-kushwaha",
+   "name": "Amit Kumar Kushwaha",
+   "designation": "Professor of Practice",
+   "department": "Artificial Intelligence and Data Science",
+   "dept": "AIDS",
+   "areas": []
+  },
+  {
+   "id": "ankit-shah",
+   "name": "Ankit Shah",
+   "designation": "Associate Professor of Practice",
+   "department": "Artificial Intelligence and Data Science",
+   "dept": "AIDS",
+   "areas": [
+    "Full-Stack Web Development",
+    "Data Visualization",
+    "Cloud Computing (AWS)",
+    "Database Design",
+    "Software Engineering",
+    "UI/UX Design"
+   ]
+  },
+  {
+   "id": "argha-das",
+   "name": "Argha Das",
+   "designation": "Associate Professor of Practice",
+   "department": "Artificial Intelligence and Data Science",
+   "dept": "AIDS",
+   "areas": [
+    "Statistical Theory",
+    "Machine Learning",
+    "Quantitative Finance",
+    "Risk Management"
+   ]
+  },
+  {
+   "id": "saurabh",
+   "name": "Saurabh",
+   "designation": "Associate Professor of Practice",
+   "department": "Artificial Intelligence and Data Science",
+   "dept": "AIDS",
+   "areas": [
+    "Agentic AI Systems",
+    "Large Language Models",
+    "Deep Neural Networks and NLP",
+    "Predictive Analytics",
+    "Enterprise AI Architecture",
+    "Reinforcement Learning"
+   ]
+  },
+  {
+   "id": "heramb-mishra",
+   "name": "Heramb Mishra",
+   "designation": "Assistant Professor of Practice",
+   "department": "Artificial Intelligence and Data Science",
+   "dept": "AIDS",
+   "areas": [
+    "Software Engineering",
+    "Computer Vision"
+   ]
+  },
+  {
+   "id": "bimal-kumar-roy",
+   "name": "Bimal Kumar Roy",
+   "designation": "Honorary Research Professor",
+   "department": "Computer Science and Engineering",
+   "dept": "CSE",
+   "areas": [
+    "Combinatorics, and application of Statistics in Cryptology and Design of Experiments"
+   ]
+  },
+  {
+   "id": "rahul-banerjee",
+   "name": "Rahul Banerjee",
+   "designation": "Professor",
+   "department": "Computer Science and Engineering",
+   "dept": "CSE",
+   "areas": [
+    "Computer Networks, ITS, HCI",
+    "Wearable Computing",
+    "IoT/CPS",
+    "AI (Intelligent Systems)",
+    "Pervasive/Ubiquitous Computing"
+   ]
+  },
+  {
+   "id": "vishv-mohan-malhotra",
+   "name": "Vishv Mohan Malhotra",
+   "designation": "Professor - Adjunct",
+   "department": "Computer Science and Engineering",
+   "dept": "CSE",
+   "areas": [
+    "Computer Science",
+    "Software Engineering",
+    "Programming"
+   ]
+  },
+  {
+   "id": "jayaprakash-kar",
+   "name": "Jayaprakash Kar",
+   "designation": "Professor",
+   "department": "Computer Science and Engineering",
+   "dept": "CSE",
+   "areas": [
+    "Cryptographic Protocols using Elliptic Curve and Pairing-based Cryptography",
+    "Blockchain",
+    "Lightweight Cryptography for IoT"
+   ]
+  },
+  {
+   "id": "sunil-kumar",
+   "name": "Sunil Kumar",
+   "designation": "Associate Professor",
+   "department": "Computer Science and Engineering",
+   "dept": "CSE",
+   "areas": [
+    "Internet of Things",
+    "Wireless Sensor Networks",
+    "Sports Analytics"
+   ]
+  },
+  {
+   "id": "preety-singh",
+   "name": "Preety Singh",
+   "designation": "Associate Professor",
+   "department": "Computer Science and Engineering",
+   "dept": "CSE",
+   "areas": [
+    "Deep Learning",
+    "Pattern Recognition",
+    "Multimedia Processing",
+    "Adversarial Networks"
+   ]
+  },
+  {
+   "id": "subrat-kumar-dash",
+   "name": "Subrat Kumar Dash",
+   "designation": "Associate Professor",
+   "department": "Computer Science and Engineering",
+   "dept": "CSE",
+   "areas": [
+    "Data Mining",
+    "System Security",
+    "Behavior Modelling"
+   ]
+  },
+  {
+   "id": "bharavi-mishra",
+   "name": "Bharavi Mishra",
+   "designation": "Associate Professor",
+   "department": "Computer Science and Engineering",
+   "dept": "CSE",
+   "areas": []
+  },
+  {
+   "id": "rajbir-kaur",
+   "name": "Rajbir Kaur",
+   "designation": "Associate Professor",
+   "department": "Computer Science and Engineering",
+   "dept": "CSE",
+   "areas": [
+    "Internet of Things",
+    "Wireless Sensor Networks",
+    "Ad Hoc Networks"
+   ]
+  },
+  {
+   "id": "poonam-gera",
+   "name": "Poonam Gera",
+   "designation": "Associate Professor",
+   "department": "Computer Science and Engineering",
+   "dept": "CSE",
+   "areas": [
+    "Quantum Computing",
+    "Trust and Security",
+    "VANET Security"
+   ]
+  },
+  {
+   "id": "nitesh-pradhan",
+   "name": "Nitesh Pradhan",
+   "designation": "Assistant Professor",
+   "department": "Computer Science and Engineering",
+   "dept": "CSE",
+   "areas": [
+    "Machine Learning",
+    "Image Processing",
+    "Computer Vision"
+   ]
+  },
+  {
+   "id": "lal-upendra-pratap-singh",
+   "name": "Lal Upendra Pratap Singh",
+   "designation": "Assistant Professor",
+   "department": "Computer Science and Engineering",
+   "dept": "CSE",
+   "areas": [
+    "Machine Learning",
+    "Deep Learning",
+    "Transfer Learning",
+    "Optimization",
+    "Applied Natural Language Processing"
+   ]
+  },
+  {
+   "id": "abhijit-adhikari",
+   "name": "Abhijit Adhikari",
+   "designation": "Assistant Professor",
+   "department": "Computer Science and Engineering",
+   "dept": "CSE",
+   "areas": [
+    "Semantic Measures",
+    "Knowledge Graphs, AI"
+   ]
+  },
+  {
+   "id": "vikas-bajpai",
+   "name": "Vikas Bajpai",
+   "designation": "Associate Professor",
+   "department": "Computer Science and Engineering",
+   "dept": "CSE",
+   "areas": []
+  },
+  {
+   "id": "varun-kumar-sharma",
+   "name": "Varun Kumar Sharma",
+   "designation": "Assistant Professor",
+   "department": "Computer Science and Engineering",
+   "dept": "CSE",
+   "areas": [
+    "Network Communication"
+   ]
+  },
+  {
+   "id": "sudheer-kumar-sharma",
+   "name": "Sudheer Kumar Sharma",
+   "designation": "Assistant Professor",
+   "department": "Computer Science and Engineering",
+   "dept": "CSE",
+   "areas": []
+  },
+  {
+   "id": "aloke-datta",
+   "name": "Aloke Datta",
+   "designation": "Assistant Professor",
+   "department": "Computer Science and Engineering",
+   "dept": "CSE",
+   "areas": [
+    "Hyperspectral Image Analysis",
+    "Pattern Recognition",
+    "Soft Computing",
+    "Image Processing",
+    "Machine Learning"
+   ]
+  },
+  {
+   "id": "saurabh-kumar",
+   "name": "Saurabh Kumar",
+   "designation": "Assistant Professor",
+   "department": "Computer Science and Engineering",
+   "dept": "CSE",
+   "areas": [
+    "Internet of Things",
+    "Collaborative Data Processing",
+    "Multiagent Systems",
+    "Cyber-Physical Systems",
+    "Artificial Intelligence"
+   ]
+  },
+  {
+   "id": "md-imran-alam",
+   "name": "Md Imran Alam",
+   "designation": "Assistant Professor",
+   "department": "Computer Science and Engineering",
+   "dept": "CSE",
+   "areas": [
+    "Formal Methods for Program Analysis and Verification",
+    "Database Applications",
+    "Blockchain",
+    "Smart Contracts",
+    "Machine Learning"
+   ]
+  },
+  {
+   "id": "anukriti-bansal",
+   "name": "Anukriti Bansal",
+   "designation": "Assistant Professor",
+   "department": "Computer Science and Engineering",
+   "dept": "CSE",
+   "areas": [
+    "Image Processing",
+    "Machine Learning",
+    "Pattern Recognition"
+   ]
+  },
+  {
+   "id": "poulami-dalapati",
+   "name": "Poulami Dalapati",
+   "designation": "Assistant Professor",
+   "department": "Computer Science and Engineering",
+   "dept": "CSE",
+   "areas": [
+    "Artificial Intelligence",
+    "Reinforcement Learning",
+    "Federated Learning",
+    "Intelligent Transportation Systems",
+    "Multi-agent Systems",
+    "Digital Twin"
+   ]
+  },
+  {
+   "id": "mohit-gupta",
+   "name": "Mohit Gupta",
+   "designation": "Assistant Professor",
+   "department": "Computer Science and Engineering",
+   "dept": "CSE",
+   "areas": [
+    "Web Security",
+    "Smart Contract Security (Blockchain/Ethereum/Solidity)",
+    "Program Analysis",
+    "Wireless Security"
+   ]
+  },
+  {
+   "id": "mukesh-k-jadon",
+   "name": "Mukesh K. Jadon",
+   "designation": "Assistant Professor",
+   "department": "Computer Science and Engineering",
+   "dept": "CSE",
+   "areas": [
+    "Data Mining",
+    "Text Mining",
+    "Machine Learning, NLP"
+   ]
+  },
+  {
+   "id": "nirmal-kumar-sivaraman",
+   "name": "Nirmal Kumar Sivaraman",
+   "designation": "Assistant Professor",
+   "department": "Computer Science and Engineering",
+   "dept": "CSE",
+   "areas": [
+    "Data Science",
+    "Social Network Analysis",
+    "Information Diffusion"
+   ]
+  },
+  {
+   "id": "ashish-kumar-dwivedi",
+   "name": "Ashish Kumar Dwivedi",
+   "designation": "Assistant Professor",
+   "department": "Computer Science and Engineering",
+   "dept": "CSE",
+   "areas": [
+    "Federated Learning",
+    "Cybersecurity",
+    "Threat Modeling",
+    "Privacy-Preserving AI",
+    "Software Architecture and Secure Systems"
+   ]
+  },
+  {
+   "id": "nikunja-bihari-kar",
+   "name": "Nikunja Bihari Kar",
+   "designation": "Assistant Professor",
+   "department": "Computer Science and Engineering",
+   "dept": "CSE",
+   "areas": [
+    "Facial Expression Analysis",
+    "Medical Image Analysis and Classification",
+    "Machine Learning",
+    "Deep Learning",
+    "Computer Vision"
+   ]
+  },
+  {
+   "id": "ankit-jha",
+   "name": "Ankit Jha",
+   "designation": "Assistant Professor",
+   "department": "Computer Science and Engineering",
+   "dept": "CSE",
+   "areas": [
+    "Computer Vision",
+    "Deep Learning",
+    "Domain Generalization/Adaptation",
+    "Remote Sensing",
+    "Prompt/Federated/Multi-task/Multimodal Learning"
+   ]
+  },
+  {
+   "id": "anubhav-shivhare",
+   "name": "Anubhav Shivhare",
+   "designation": "Assistant Professor",
+   "department": "Computer Science and Engineering",
+   "dept": "CSE",
+   "areas": [
+    "Internet of Things",
+    "Cyber Law and Information Security",
+    "Wireless Sensor Networks",
+    "IoT Data Analytics"
+   ]
+  },
+  {
+   "id": "rukhsar-sultana",
+   "name": "Rukhsar Sultana",
+   "designation": "Assistant Professor",
+   "department": "Computer Science and Engineering",
+   "dept": "CSE",
+   "areas": [
+    "Vehicular Ad Hoc Network Security",
+    "Software Defined Networks",
+    "Internet of Vehicles",
+    "Cognitive Radio Networks"
+   ]
+  },
+  {
+   "id": "debranjan-pal",
+   "name": "Debranjan Pal",
+   "designation": "Assistant Professor",
+   "department": "Computer Science and Engineering",
+   "dept": "CSE",
+   "areas": [
+    "Cryptography and Security: Design and Cryptanalysis of Lightweight Block Ciphers",
+    "Side Channel Analysis of PQC Schemes",
+    "Privacy-Preserving Secure Computation"
+   ]
+  },
+  {
+   "id": "mohammed-wasid",
+   "name": "Mohammed Wasid",
+   "designation": "Assistant Professor",
+   "department": "Computer Science and Engineering",
+   "dept": "CSE",
+   "areas": [
+    "Machine Learning",
+    "Deep Learning",
+    "Computational Intelligence",
+    "Web Personalization",
+    "Recommender Systems"
+   ]
+  },
+  {
+   "id": "aniket-pal",
+   "name": "Aniket Pal",
+   "designation": "Assistant Professor",
+   "department": "Computer Science and Engineering",
+   "dept": "CSE",
+   "areas": [
+    "Computer Vision",
+    "Document Understanding",
+    "Visual Question Answering",
+    "Multimodal LLMs",
+    "Reinforcement Learning"
+   ]
+  },
+  {
+   "id": "girish-sharma",
+   "name": "Girish Sharma",
+   "designation": "Assistant Professor",
+   "department": "Computer Science and Engineering",
+   "dept": "CSE",
+   "areas": [
+    "IoT Security",
+    "Secure Communication Protocols",
+    "High Performance Computing"
+   ]
+  },
+  {
+   "id": "sachin-raja",
+   "name": "Sachin Raja",
+   "designation": "Assistant Professor",
+   "department": "Computer Science and Engineering",
+   "dept": "CSE",
+   "areas": []
+  },
+  {
+   "id": "anmol-kumar",
+   "name": "Anmol Kumar",
+   "designation": "Assistant Professor",
+   "department": "Computer Science and Engineering",
+   "dept": "CSE",
+   "areas": [
+    "Cloud Security",
+    "Network Security"
+   ]
+  },
+  {
+   "id": "krishan-pal-singh",
+   "name": "Krishan Pal Singh",
+   "designation": "Assistant Professor",
+   "department": "Computer Science and Engineering",
+   "dept": "CSE",
+   "areas": [
+    "Tor/Anonymous Communication Networks",
+    "Network Security",
+    "Privacy Enhancing Technologies, IoT",
+    "OSINT and Dark Web"
+   ]
+  },
+  {
+   "id": "parul-khandelwal",
+   "name": "Parul Khandelwal",
+   "designation": "Assistant Professor",
+   "department": "Computer Science and Engineering",
+   "dept": "CSE",
+   "areas": []
+  },
+  {
+   "id": "bhawani-shankar-panda",
+   "name": "Bhawani Shankar Panda",
+   "designation": "Professor",
+   "department": "Computer Science and Engineering",
+   "dept": "CSE",
+   "areas": []
+  },
+  {
+   "id": "ranjan-gangopadhyay",
+   "name": "Ranjan Gangopadhyay",
+   "designation": "Research Professor",
+   "department": "Electronics and Communication Engineering",
+   "dept": "ECE",
+   "areas": []
+  },
+  {
+   "id": "raghuvir-singh-tomar",
+   "name": "Raghuvir Singh Tomar",
+   "designation": "Professor of Practice",
+   "department": "Electronics and Communication Engineering",
+   "dept": "ECE",
+   "areas": [
+    "Electromagnetics and Microwave Engineering"
+   ]
+  },
+  {
+   "id": "suresh-raju-c-pillai",
+   "name": "Suresh Raju C. Pillai",
+   "designation": "Professor of Practice",
+   "department": "Electronics and Communication Engineering",
+   "dept": "ECE",
+   "areas": [
+    "EM wave propagation",
+    "microwave probing techniques",
+    "planetary studies (Earth, Venus, Moon)",
+    "ChaSTE payload PI for Chandrayaan-2/3"
+   ]
+  },
+  {
+   "id": "kusum-lata",
+   "name": "Kusum Lata",
+   "designation": "Professor",
+   "department": "Electronics and Communication Engineering",
+   "dept": "ECE",
+   "areas": [
+    "Digital System Design using FPGAs",
+    "Design for Testability",
+    "Hardware Security",
+    "Hardware Implementation of Cryptographic Algorithms and Deep Learning Algorithms"
+   ]
+  },
+  {
+   "id": "soumitra-debnath",
+   "name": "Soumitra Debnath",
+   "designation": "Professor",
+   "department": "Electronics and Communication Engineering",
+   "dept": "ECE",
+   "areas": []
+  },
+  {
+   "id": "divyang-r-rawal",
+   "name": "Divyang R. Rawal",
+   "designation": "Associate Professor",
+   "department": "Electronics and Communication Engineering",
+   "dept": "ECE",
+   "areas": [
+    "Wireless Communication",
+    "MIMO",
+    "OFDM",
+    "WiMax/LTE-A/WLAN Physical Layer Signal Processing",
+    "Li-Fi/VLC",
+    "5G and beyond"
+   ]
+  },
+  {
+   "id": "abhishek-sharma",
+   "name": "Abhishek Sharma",
+   "designation": "Associate Professor",
+   "department": "Electronics and Communication Engineering",
+   "dept": "ECE",
+   "areas": [
+    "Smart Embedded Systems",
+    "IoT and CPS",
+    "Real-time Systems"
+   ]
+  },
+  {
+   "id": "joyeeta-singha",
+   "name": "Joyeeta Singha",
+   "designation": "Associate Professor",
+   "department": "Electronics and Communication Engineering",
+   "dept": "ECE",
+   "areas": [
+    "Image and Video Processing",
+    "Hand Gesture Recognition",
+    "Computer Vision"
+   ]
+  },
+  {
+   "id": "m-v-deepak-nair",
+   "name": "M. V. Deepak Nair",
+   "designation": "Associate Professor",
+   "department": "Electronics and Communication Engineering",
+   "dept": "ECE",
+   "areas": [
+    "Linearization Techniques for High Frequency Power Amplifiers",
+    "Digital Predistortion",
+    "Microwave Passive Device Design"
+   ]
+  },
+  {
+   "id": "gaurav-chatterjee",
+   "name": "Gaurav Chatterjee",
+   "designation": "Assistant Professor",
+   "department": "Electronics and Communication Engineering",
+   "dept": "ECE",
+   "areas": [
+    "MEMS",
+    "Sensors",
+    "Robotics",
+    "Battery Management Systems"
+   ]
+  },
+  {
+   "id": "sandeep-saini",
+   "name": "Sandeep Saini",
+   "designation": "Associate Professor",
+   "department": "Electronics and Communication Engineering",
+   "dept": "ECE",
+   "areas": [
+    "VLSI Design",
+    "Cognitive Computing",
+    "Natural Language Processing",
+    "Machine Learning"
+   ]
+  },
+  {
+   "id": "anirudh-agarwal",
+   "name": "Anirudh Agarwal",
+   "designation": "Assistant Professor",
+   "department": "Electronics and Communication Engineering",
+   "dept": "ECE",
+   "areas": [
+    "Wireless Communication (NTN, UAV, Intelligent Reflecting Surfaces, off/in-body communication)",
+    "Applied Optimization and Deep Learning"
+   ]
+  },
+  {
+   "id": "purnendu-karmakar",
+   "name": "Purnendu Karmakar",
+   "designation": "Assistant Professor",
+   "department": "Electronics and Communication Engineering",
+   "dept": "ECE",
+   "areas": [
+    "Wireless/Green Communication",
+    "Stochastic Geometry",
+    "Indoor Localization",
+    "Machine Learning",
+    "Sentiment and Social Network Analysis"
+   ]
+  },
+  {
+   "id": "santosh-shah",
+   "name": "Santosh Shah",
+   "designation": "Associate Professor",
+   "department": "Electronics and Communication Engineering",
+   "dept": "ECE",
+   "areas": [
+    "Resource Allocation in UAV Swarms",
+    "Sensor Selection and Routing in IoT",
+    "Distributed Algorithms",
+    "Convex/Nonconvex Optimization"
+   ]
+  },
+  {
+   "id": "kanjalochan-jena",
+   "name": "Kanjalochan Jena",
+   "designation": "Associate Professor",
+   "department": "Electronics and Communication Engineering",
+   "dept": "ECE",
+   "areas": [
+    "Solid-State Devices",
+    "Nanotechnology and Biosensors",
+    "Compact Modeling and Simulation"
+   ]
+  },
+  {
+   "id": "ritesh-bhardwaj",
+   "name": "Ritesh Bhardwaj",
+   "designation": "Assistant Professor",
+   "department": "Electronics and Communication Engineering",
+   "dept": "ECE",
+   "areas": [
+    "Solid-State Devices",
+    "Semiconductor Process Development",
+    "Photovoltaics",
+    "Emerging Memories/Technologies",
+    "CMOS VLSI"
+   ]
+  },
+  {
+   "id": "jeet-ghosh",
+   "name": "Jeet Ghosh",
+   "designation": "Assistant Professor",
+   "department": "Electronics and Communication Engineering",
+   "dept": "ECE",
+   "areas": [
+    "MIMO Antennas",
+    "Antenna Arrays",
+    "Frequency Selective Surfaces",
+    "Biomedical Implantable Antennas",
+    "Wireless Power Transfer"
+   ]
+  },
+  {
+   "id": "harish-chandra-kumawat",
+   "name": "Harish Chandra Kumawat",
+   "designation": "Assistant Professor",
+   "department": "Electronics and Communication Engineering",
+   "dept": "ECE",
+   "areas": [
+    "RF",
+    "Signal Processing",
+    "Radar",
+    "Radar Signal Processing"
+   ]
+  },
+  {
+   "id": "vaibhav-kumar-gupta",
+   "name": "Vaibhav Kumar Gupta",
+   "designation": "Assistant Professor",
+   "department": "Electronics and Communication Engineering",
+   "dept": "ECE",
+   "areas": [
+    "Game Theoretic Algorithms for Wireless Cellular Networks",
+    "Non-Terrestrial Networks",
+    "Coflow Scheduling",
+    "Resource Allocation in Data Centers"
+   ]
+  },
+  {
+   "id": "shailza-gotra",
+   "name": "Shailza Gotra",
+   "designation": "Assistant Professor",
+   "department": "Electronics and Communication Engineering",
+   "dept": "ECE",
+   "areas": [
+    "Microwave and Millimeter-wave Antennas",
+    "Radar Systems",
+    "Microwave Absorbers",
+    "Electromagnetics"
+   ]
+  },
+  {
+   "id": "durga-prasad-mishra",
+   "name": "Durga Prasad Mishra",
+   "designation": "Assistant Professor",
+   "department": "Electronics and Communication Engineering",
+   "dept": "ECE",
+   "areas": [
+    "Chipless RFID",
+    "RFID Tag/Reader Design",
+    "Electromagnetism",
+    "Microwave and Antenna Engineering"
+   ]
+  },
+  {
+   "id": "chirag-kumar",
+   "name": "Chirag Kumar",
+   "designation": "Assistant Professor",
+   "department": "Electronics and Communication Engineering",
+   "dept": "ECE",
+   "areas": [
+    "Optimization in Signal Processing",
+    "Pattern Recognition",
+    "Indoor Localization, IoT"
+   ]
+  },
+  {
+   "id": "gopinath-samanta",
+   "name": "Gopinath Samanta",
+   "designation": "Assistant Professor",
+   "department": "Electronics and Communication Engineering",
+   "dept": "ECE",
+   "areas": [
+    "Implantable and Wearable Antenna",
+    "Wireless Power Transfer",
+    "THz Antenna/Absorber",
+    "Metasurfaces"
+   ]
+  },
+  {
+   "id": "harshvardhan-kumar",
+   "name": "Harshvardhan Kumar",
+   "designation": "Assistant Professor",
+   "department": "Electronics and Communication Engineering",
+   "dept": "ECE",
+   "areas": [
+    "Optoelectronic Devices",
+    "Nano-photonics",
+    "Silicon-based Photonics",
+    "GeSn-based Photodetectors and Light Emitters"
+   ]
+  },
+  {
+   "id": "suvadeep-choudhury",
+   "name": "Suvadeep Choudhury",
+   "designation": "Assistant Professor",
+   "department": "Electronics and Communication Engineering",
+   "dept": "ECE",
+   "areas": [
+    "Antennas",
+    "Electromagnetics",
+    "RF and Microwave Engineering"
+   ]
+  },
+  {
+   "id": "bharat-verma",
+   "name": "Bharat Verma",
+   "designation": "Assistant Professor",
+   "department": "Electronics and Communication Engineering",
+   "dept": "ECE",
+   "areas": [
+    "Control Systems",
+    "Indirect Design Approach",
+    "PID Control",
+    "Intelligent Control",
+    "Biomedical Signal Processing"
+   ]
+  },
+  {
+   "id": "nikhil-raj",
+   "name": "Nikhil Raj",
+   "designation": "Assistant Professor",
+   "department": "Electronics and Communication Engineering",
+   "dept": "ECE",
+   "areas": [
+    "Microelectronics",
+    "Low Power Current Mode Circuits",
+    "Bio-inspired Circuits"
+   ]
+  },
+  {
+   "id": "akash-gupta",
+   "name": "Akash Gupta",
+   "designation": "Assistant Professor",
+   "department": "Electronics and Communication Engineering",
+   "dept": "ECE",
+   "areas": [
+    "Optical Wireless Communication",
+    "Visible Light Communication",
+    "Cooperative Communication",
+    "SWIPT",
+    "ML in Wireless Communication"
+   ]
+  },
+  {
+   "id": "rohit-rana",
+   "name": "Rohit Rana",
+   "designation": "Assistant Professor",
+   "department": "Electronics and Communication Engineering",
+   "dept": "ECE",
+   "areas": [
+    "Robotics",
+    "Digital Signal Processing",
+    "Embedded Systems",
+    "Microcontrollers",
+    "Control Systems"
+   ]
+  },
+  {
+   "id": "navneet-upadhyay",
+   "name": "Navneet Upadhyay",
+   "designation": "Assistant Professor",
+   "department": "Electronics and Communication Engineering",
+   "dept": "ECE",
+   "areas": [
+    "Speech and Audio Processing",
+    "Speech Enhancement and Recognition",
+    "Multi-resolution Analysis",
+    "Digital Signal Processing"
+   ]
+  },
+  {
+   "id": "manju-dhariwal",
+   "name": "Manju Dhariwal",
+   "designation": "Professor",
+   "department": "Humanities and Social Sciences",
+   "dept": "HSS",
+   "areas": [
+    "Modernist Studies",
+    "Gender and Feminist Studies",
+    "Indian Writing in English"
+   ]
+  },
+  {
+   "id": "rajbala-singh",
+   "name": "Rajbala Singh",
+   "designation": "Associate Professor",
+   "department": "Humanities and Social Sciences",
+   "dept": "HSS",
+   "areas": [
+    "Social Psychology",
+    "Health Psychology",
+    "Organizational Behaviour",
+    "Psychology of Technology"
+   ]
+  },
+  {
+   "id": "usha-kanoongo",
+   "name": "Usha Kanoongo",
+   "designation": "Associate Professor",
+   "department": "Humanities and Social Sciences",
+   "dept": "HSS",
+   "areas": []
+  },
+  {
+   "id": "narendra-kumar",
+   "name": "Narendra Kumar",
+   "designation": "Associate Professor",
+   "department": "Humanities and Social Sciences",
+   "dept": "HSS",
+   "areas": [
+    "Postcolonial Studies",
+    "Decoloniality",
+    "Ethnic Conflict",
+    "Literature of the Indian Subcontinent and Caribbean/African Diaspora",
+    "Adaptation/Film Studies",
+    "Digital Humanities"
+   ]
+  },
+  {
+   "id": "payel-pal",
+   "name": "Payel Pal",
+   "designation": "Associate Professor",
+   "department": "Humanities and Social Sciences",
+   "dept": "HSS",
+   "areas": [
+    "South Asian Literature",
+    "Postcolonial Studies",
+    "Ecology",
+    "Film and Cultural Studies",
+    "Women and Gender Studies"
+   ]
+  },
+  {
+   "id": "surinder-singh-nehra",
+   "name": "Surinder Singh Nehra",
+   "designation": "Associate Professor",
+   "department": "Humanities and Social Sciences",
+   "dept": "HSS",
+   "areas": [
+    "Social Security",
+    "Urbanization",
+    "Infrastructure"
+   ]
+  },
+  {
+   "id": "swati-sharma",
+   "name": "Swati Sharma",
+   "designation": "Assistant Professor",
+   "department": "Humanities and Social Sciences",
+   "dept": "HSS",
+   "areas": [
+    "Economics of Education",
+    "Labour Economics",
+    "Development Economics",
+    "Digital Skilling"
+   ]
+  },
+  {
+   "id": "ayan-chakrabotry",
+   "name": "Ayan Chakrabotry",
+   "designation": "Assistant Professor",
+   "department": "Humanities and Social Sciences",
+   "dept": "HSS",
+   "areas": [
+    "Classical and Modern Indian Literature",
+    "Indian Aesthetics",
+    "Gandhian Studies",
+    "Performance Studies",
+    "Decolonial Literature"
+   ]
+  },
+  {
+   "id": "atika-srivastava",
+   "name": "Atika Srivastava",
+   "designation": "Assistant Professor",
+   "department": "Humanities and Social Sciences",
+   "dept": "HSS",
+   "areas": [
+    "Gender in Management",
+    "Employee Well-Being",
+    "Organizational Behavior and HRM",
+    "Social Psychology"
+   ]
+  },
+  {
+   "id": "prachi-sharma",
+   "name": "Prachi Sharma",
+   "designation": "Assistant Professor",
+   "department": "Humanities and Social Sciences",
+   "dept": "HSS",
+   "areas": []
+  },
+  {
+   "id": "prateek-rathore",
+   "name": "Prateek Rathore",
+   "designation": "Assistant Professor",
+   "department": "Communication and Computer Engineering",
+   "dept": "CCE",
+   "areas": [
+    "Modelling",
+    "Simulation and Analyses of Wireless Networks (WSN, 5G)"
+   ]
+  },
+  {
+   "id": "priyanka-gupta",
+   "name": "Priyanka Gupta",
+   "designation": "Assistant Professor",
+   "department": "Communication and Computer Engineering",
+   "dept": "CCE",
+   "areas": [
+    "Anti-spoofing for Voice Biometric Systems",
+    "Voice Liveness Detection",
+    "Automatic Speech Recognition",
+    "Speech/Audio Signal Processing"
+   ]
+  },
+  {
+   "id": "rahul-sharma",
+   "name": "Rahul Sharma",
+   "designation": "Assistant Professor",
+   "department": "Communication and Computer Engineering",
+   "dept": "CCE",
+   "areas": [
+    "Deep Learning",
+    "Neuroimaging",
+    "Medical Imaging Analysis"
+   ]
+  },
+  {
+   "id": "gaurav-verma",
+   "name": "Gaurav Verma",
+   "designation": "Assistant Professor",
+   "department": "Communication and Computer Engineering",
+   "dept": "CCE",
+   "areas": [
+    "Optical Information Processing",
+    "Optical Security and Authentication",
+    "Image Encryption/Decryption",
+    "Biometrics",
+    "Optical Imaging"
+   ]
+  },
+  {
+   "id": "richa-priyadarshani",
+   "name": "Richa Priyadarshani",
+   "designation": "Assistant Professor",
+   "department": "Communication and Computer Engineering",
+   "dept": "CCE",
+   "areas": [
+    "Optical Wireless Communication for 6G, VLC",
+    "Li-Fi",
+    "THz/mmWave Communication",
+    "Quantum Communication",
+    "ML in Communication Engineering"
+   ]
+  },
+  {
+   "id": "nishant-gupta",
+   "name": "Nishant Gupta",
+   "designation": "Assistant Professor",
+   "department": "Communication and Computer Engineering",
+   "dept": "CCE",
+   "areas": [
+    "5G Networks",
+    "UAV Communications",
+    "Air-borne Networks",
+    "Green Communication",
+    "Resource Allocation",
+    "MIMO"
+   ]
+  },
+  {
+   "id": "soumya-mukherjee",
+   "name": "Soumya Mukherjee",
+   "designation": "Assistant Professor",
+   "department": "Communication and Computer Engineering",
+   "dept": "CCE",
+   "areas": [
+    "Image Forensics",
+    "Image Security",
+    "Steganography",
+    "Image Watermarking"
+   ]
+  },
+  {
+   "id": "dhruba-jyoti-kalita",
+   "name": "Dhruba Jyoti Kalita",
+   "designation": "Assistant Professor",
+   "department": "Communication and Computer Engineering",
+   "dept": "CCE",
+   "areas": [
+    "Artificial Intelligence",
+    "Machine Learning",
+    "Optimization"
+   ]
+  },
+  {
+   "id": "malika-acharya",
+   "name": "Malika Acharya",
+   "designation": "Assistant Professor",
+   "department": "Communication and Computer Engineering",
+   "dept": "CCE",
+   "areas": [
+    "Social Network Analysis",
+    "Geospatial Analysis",
+    "Artificial Intelligence",
+    "Recommender Systems"
+   ]
+  },
+  {
+   "id": "abhishek-grover",
+   "name": "Abhishek Grover",
+   "designation": "Assistant Professor",
+   "department": "Communication and Computer Engineering",
+   "dept": "CCE",
+   "areas": [
+    "Smart Sensor Systems",
+    "Signal Processing",
+    "Data Science"
+   ]
+  },
+  {
+   "id": "arijit-roy",
+   "name": "Arijit Roy",
+   "designation": "Assistant Professor",
+   "department": "Communication and Computer Engineering",
+   "dept": "CCE",
+   "areas": [
+    "5G/6G Communication Systems",
+    "Massive MIMO",
+    "Chirp Waveforms",
+    "SWIPT",
+    "Integrated Sensing and Communication",
+    "IRS-based Communication"
+   ]
+  },
+  {
+   "id": "sachin-gupta",
+   "name": "Sachin Gupta",
+   "designation": "Assistant Professor",
+   "department": "Communication and Computer Engineering",
+   "dept": "CCE",
+   "areas": [
+    "Deep Learning",
+    "Intelligent Farming Systems",
+    "Computer Vision",
+    "Crop Monitoring",
+    "Agricultural Automation"
+   ]
+  },
+  {
+   "id": "shubham-pandey",
+   "name": "Shubham Pandey",
+   "designation": "Assistant Professor",
+   "department": "Communication and Computer Engineering",
+   "dept": "CCE",
+   "areas": [
+    "Wireless Networks",
+    "Internet of Things",
+    "LoRaWAN",
+    "Edge Intelligence"
+   ]
+  }
+ ]
+}

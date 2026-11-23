@@ -1,26 +1,94 @@
 @import "tailwindcss";
 
+@custom-variant dark (&:where(.dark, .dark *));
+
+/* Design tokens: soft grey canvas, floating white panels, LNMIIT blue + orange. */
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  --canvas: #eef0f4;      /* app background behind the floating panels */
+  --bg: #ffffff;          /* panel background */
+  --surface: #ffffff;
+  --sunken: #f3f5f8;
+  --ink: #141a23;
+  --ink-2: #4a5462;
+  --muted: #8a93a1;
+  --line: #e8ebf0;
+  --line-strong: #d6dbe3;
+  /* LNMIIT brand: blue letters, orange step mark */
+  --brand: #1b9ad8;
+  --brand-ink: #0d79b3;
+  --brand-soft: #e9f5fc;
+  --orange: #f26a35;
+  --shadow: 0 1px 2px rgba(16, 24, 40, 0.04), 0 4px 16px -4px rgba(16, 24, 40, 0.06);
+}
+.dark {
+  --canvas: #0b0d12;
+  --bg: #14171e;
+  --surface: #191d25;
+  --sunken: #1f242e;
+  --ink: #eef1f5;
+  --ink-2: #b8c0cc;
+  --muted: #7f8896;
+  --line: #262c37;
+  --line-strong: #333a47;
+  --brand: #38b2ec;
+  --brand-ink: #6cc7f2;
+  --brand-soft: #16293a;
+  --orange: #ff7a45;
+  --shadow: 0 1px 2px rgba(0, 0, 0, 0.3), 0 8px 24px -8px rgba(0, 0, 0, 0.5);
 }
 
 @theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+  --font-sans: var(--font-geist), ui-sans-serif, system-ui, sans-serif;
+  --font-display: var(--font-geist), ui-sans-serif, system-ui, sans-serif;
+  --font-mono: var(--font-geist-mono), ui-monospace, monospace;
+
+  --color-canvas: var(--canvas);
+  --color-bg: var(--bg);
+  --color-surface: var(--surface);
+  --color-sunken: var(--sunken);
+  --color-ink: var(--ink);
+  --color-ink-2: var(--ink-2);
+  --color-muted: var(--muted);
+  --color-line: var(--line);
+  --color-line-strong: var(--line-strong);
+  --color-brand: var(--brand);
+  --color-brand-ink: var(--brand-ink);
+  --color-brand-soft: var(--brand-soft);
+  --color-orange: var(--orange);
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
+@theme {
+  --animate-rise: rise 0.28s cubic-bezier(0.2, 0.7, 0.2, 1) both;
+  @keyframes rise {
+    from { opacity: 0; transform: translateY(4px); }
+    to { opacity: 1; transform: none; }
   }
 }
 
+html { color-scheme: light; }
+html.dark { color-scheme: dark; }
+
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  background: var(--canvas);
+  color: var(--ink);
+  -webkit-font-smoothing: antialiased;
+  font-feature-settings: "ss01", "cv11";
 }
+
+::selection { background: var(--brand); color: #fff; }
+
+.scrollbar-thin { scrollbar-width: thin; scrollbar-color: var(--line-strong) transparent; }
+
+/* small-caps style label used across the app */
+.label { font-family: var(--font-mono); font-size: 10.5px; letter-spacing: 0.08em; text-transform: uppercase; color: var(--muted); }
+
+.caret { display: inline-block; width: 7px; height: 15px; background: var(--ink); vertical-align: -2px; animation: caret 1s steps(1) infinite; }
+@keyframes caret { 50% { opacity: 0; } }
+
+@media print {
+  .no-print { display: none !important; }
+  body { background: white; }
+}
+
+.panel { background: var(--bg); border: 1px solid var(--line); box-shadow: var(--shadow); }
+.card { background: var(--surface); border: 1px solid var(--line); border-radius: 16px; box-shadow: var(--shadow); }
