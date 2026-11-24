@@ -24,6 +24,11 @@ npm run dev      # http://localhost:3000
 | `/courses` | Course catalogue with search, department chips and semester filter. |
 | `/courses/[code]` | Full CIF document with section navigation and Print / Save as PDF. |
 | `/faculty` | Faculty view: CIF status overview and a placeholder for CIF upload. |
+| `/accreditation` | Faculty: NBA/NAAC workspace. CO-PO mapping suggested from each CIF (Claude with an API key, rules without), assessments with question-to-CO tags and marks (paste from Excel), CO and PO attainment, and a printable attainment report with an action plan. |
+| `/feedback` | Students: course exit survey, rated per course outcome. Feeds the indirect attainment. |
+| `/attendance` | Faculty: rotating QR code (new code every 15 s) and a 6-letter code, live roster, register with 75% flags and CSV export. Students: type or scan the code, see their % and how many classes they need to recover. `/attendance/check-in` is where the QR points. |
+| `/tutor` | Students: course tutor that answers doubts from the course's CIF and classroom posts, plus practice quizzes (scores count as study time). Faculty ("Student doubts"): confirm or correct answers, most-asked topics, weakest quiz topics. |
+| `/progress` | Faculty now also get an **early-warning** panel: attendance, study, marks and quiz scores combined, with a "Check in" message the student sees. |
 
 Student / Faculty switch and dark mode live in the sidebar.
 

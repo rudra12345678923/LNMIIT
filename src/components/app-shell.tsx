@@ -4,7 +4,7 @@ import Link from "next/link";
 import { usePathname, useRouter } from "next/navigation";
 import { useEffect, useState } from "react";
 import clsx from "clsx";
-import { BookOpen, BriefcaseBusiness, Cable, CalendarDays, ClipboardList, FolderKanban, LineChart, ListChecks, Menu, MessageCircle, Network, PenTool, Puzzle, Sparkles, Users, Workflow, HeartHandshake, type LucideIcon } from "lucide-react";
+import { Award, ClipboardCheck, GraduationCap, MessageSquareText, BookOpen, BriefcaseBusiness, Cable, CalendarDays, ClipboardList, FolderKanban, LineChart, ListChecks, Menu, MessageCircle, Network, PenTool, Puzzle, Sparkles, Users, Workflow, HeartHandshake, type LucideIcon } from "lucide-react";
 import { signOutState, useApp } from "@/components/providers";
 import type { Role } from "@/lib/types";
 import { Logo } from "@/components/logo";
@@ -23,7 +23,15 @@ const NAV: { section: string; items: NavItem[] }[] = [
       { href: "/calendar", label: "Calendar", icon: CalendarDays, roles: ["student", "faculty"] },
       { href: "/workspaces", label: "Workspaces", icon: FolderKanban, roles: ["student", "faculty"] },
       { href: "/classrooms", label: "Classrooms", icon: Users, roles: ["student", "faculty"] },
+    ],
+  },
+  {
+    section: "Learning",
+    items: [
+      { href: "/tutor", label: "Course tutor", icon: GraduationCap, roles: ["student"] },
+      { href: "/attendance", label: "Attendance", icon: ClipboardCheck, roles: ["student"] },
       { href: "/progress", label: "My progress", icon: LineChart, roles: ["student"] },
+      { href: "/feedback", label: "Course feedback", icon: MessageSquareText, roles: ["student"] },
       { href: "/mentors", label: "Find a mentor", icon: Sparkles, roles: ["student"] },
     ],
   },
@@ -31,7 +39,10 @@ const NAV: { section: string; items: NavItem[] }[] = [
     section: "Teaching",
     items: [
       { href: "/teaching", label: "Teaching studio", icon: PenTool, roles: ["faculty"] },
+      { href: "/attendance", label: "Attendance", icon: ClipboardCheck, roles: ["faculty"] },
       { href: "/progress", label: "Student progress", icon: LineChart, roles: ["faculty"] },
+      { href: "/tutor", label: "Student doubts", icon: GraduationCap, roles: ["faculty"] },
+      { href: "/accreditation", label: "Accreditation", icon: Award, roles: ["faculty"] },
       { href: "/mentoring", label: "Mentoring", icon: HeartHandshake, roles: ["faculty"] },
       { href: "/placement", label: "Placement assistant", icon: BriefcaseBusiness, roles: ["faculty"] },
       { href: "/faculty", label: "Course forms", icon: ClipboardList, roles: ["faculty"] },
@@ -74,7 +85,9 @@ export function AppShell({ children }: { children: React.ReactNode }) {
   useEffect(() => {
     if (!ready || signedIn || isLogin) return;
     if (signOutState.onPurpose) return; // the account menu is already on its way to /login
-    router.replace(`/login${pathname && pathname !== "/" ? `?next=${encodeURIComponent(pathname)}` : ""}`);
+    // Keep the query too, so a scanned attendance link still works after signing in.
+    const next = pathname && pathname !== "/" ? pathname + window.location.search : "";
+    router.replace(`/login${next ? `?next=${encodeURIComponent(next)}` : ""}`);
   }, [ready, signedIn, isLogin, pathname, router]);
 
   if (isLogin) return <>{children}</>;

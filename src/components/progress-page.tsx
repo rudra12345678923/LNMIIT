@@ -6,6 +6,7 @@ import { useApp } from "@/components/providers";
 import { addDays, parseYmd, syllabusTopics, today, useAcademics, ymd, type StudyLog } from "@/lib/academics";
 import { rollFromEmail, useClassrooms } from "@/lib/classrooms";
 import { Button, Chip, Empty, Field, Page, Stat, inputCls } from "@/components/ui";
+import { EarlyWarningPanel, NudgeBanner } from "@/components/early-warning";
 
 // Student progress. Faculty see each classroom: how much of the syllabus has
 // been taught, who is keeping up with study and who has gone quiet. Students
@@ -159,6 +160,8 @@ function FacultyProgress() {
         <Stat label="Need attention" value={counts.Slipping + counts.Inactive} hint={`${counts.Slipping} slipping, ${counts.Inactive} inactive`} />
       </div>
 
+      <EarlyWarningPanel room={room} />
+
       <div className="mt-4 grid gap-4 lg:grid-cols-[1.6fr_1fr]">
         <section className="card p-5">
           <div className="flex items-baseline justify-between">
@@ -254,6 +257,7 @@ function StudentProgress() {
   const week = daily.slice(-7).reduce((a, b) => a + b, 0);
   return (
     <Page wide title="My progress" subtitle="Your study time and the topics taught in class that you have not revised yet.">
+      <NudgeBanner />
       <div className="grid gap-3 sm:grid-cols-3">
         <Stat label="This week" value={`${Math.floor(week / 60)}h ${week % 60}m`} hint="study time logged" />
         <Stat label="Streak" value={`${streak} day${streak === 1 ? "" : "s"}`} hint="days in a row with study logged" />
