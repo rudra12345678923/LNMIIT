@@ -3,7 +3,7 @@
 import clsx from "clsx";
 import { CheckCircle2, ClipboardPaste, Download, Loader2, Plus, Printer, Sparkles, Trash2, X } from "lucide-react";
 import { useMemo, useState } from "react";
-import { useApp } from "@/components/providers";
+import { useViewer } from "@/lib/viewer";
 import { rollFromEmail, useClassrooms } from "@/lib/classrooms";
 import { getCif } from "@/lib/knowledge";
 import { blankAssessment, useAccreditation, type CourseObe } from "@/lib/accreditation";
@@ -31,7 +31,7 @@ export function AccreditationPage() {
 }
 
 function Workspace() {
-  const { email } = useApp();
+  const { email } = useViewer();
   const { classrooms } = useClassrooms();
   const obe = useAccreditation();
   const rooms = classrooms.filter((c) => c.owner === email && c.courseCode && getCif(c.courseCode));
@@ -503,7 +503,7 @@ function csv(rows: (string | number)[][]) {
 }
 
 function Report({ room, cif, course, assessments }: { room: Classroom; cif: CIF; course: CourseObe; assessments: Assessment[] }) {
-  const { email } = useApp();
+  const { email } = useViewer();
   const { students, cos, pos } = useAttainment(room, cif, course, assessments);
   const s = course.settings;
 

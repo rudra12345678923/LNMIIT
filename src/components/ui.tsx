@@ -4,14 +4,22 @@ import clsx from "clsx";
 import { forwardRef } from "react";
 import type { Role } from "@/lib/types";
 import { useApp } from "@/components/providers";
+import { useViewer } from "@/lib/viewer";
 
 // Small shared building blocks for the faculty and student tools.
 
 export function Page({ title, subtitle, eyebrow, action, children, wide }: {
   title: string; subtitle?: string; eyebrow?: string; action?: React.ReactNode; children: React.ReactNode; wide?: boolean;
 }) {
+  const { sample, role } = useViewer();
   return (
     <div className={clsx("mx-auto px-5 pb-20 pt-10 sm:px-8 sm:pt-14", wide ? "max-w-[1180px]" : "max-w-[980px]")}>
+      {sample && (
+        <p className="no-print mb-5 inline-flex items-center gap-2 rounded-full bg-orange/10 px-3 py-1 text-[12px] font-medium text-orange">
+          <span className="size-1.5 rounded-full bg-orange" />
+          Sample data: you {role === "faculty" ? "have no classrooms" : "are not in a classroom"} yet, so this shows the demo class
+        </p>
+      )}
       <header className="flex flex-wrap items-end justify-between gap-4 animate-rise">
         <div>
           {eyebrow && <p className="label mb-3">{eyebrow}</p>}

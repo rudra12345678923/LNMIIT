@@ -5,6 +5,7 @@ import { useMemo, useState } from "react";
 import clsx from "clsx";
 import { CalendarPlus, Check, ChevronLeft, ChevronRight, Sparkles, Trash2, X } from "lucide-react";
 import { useApp } from "@/components/providers";
+import { useViewer } from "@/lib/viewer";
 import { useClassrooms } from "@/lib/classrooms";
 import { getCif } from "@/lib/knowledge";
 import {
@@ -28,7 +29,8 @@ type Selected = { type: "session"; id: string } | { type: "event"; id: string } 
 const thisWeek = () => startOfWeek(addDays(new Date(), new Date().getDay() === 0 ? 1 : 0));
 
 export function CalendarPage() {
-  const { role, email } = useApp();
+  const { role } = useApp();
+  const { email } = useViewer();
   const { classrooms } = useClassrooms();
   const { sessions, ready } = useAcademics();
   const [events, setEvents] = useUserState<PersonalEvent[]>("calendar-events", () => []);
@@ -190,7 +192,8 @@ function CoverageCard({ rooms, sessions }: { rooms: { id: string; name: string; 
 }
 
 function SessionPanel({ s, onClose }: { s?: ClassSession; onClose: () => void }) {
-  const { role, email } = useApp();
+  const { role } = useApp();
+  const { email } = useViewer();
   const { logs, logStudy, updateSession, removeSession } = useAcademics();
   const { classrooms } = useClassrooms();
   if (!s) return null;
@@ -265,7 +268,8 @@ function NewPanel({ initial, date, rooms, onEvent, onClose, onJump }: {
   initial: "class" | "plan" | "event"; date?: string; rooms: { id: string; name: string; code?: string }[];
   onEvent: (e: Omit<PersonalEvent, "id">) => void; onClose: () => void; onJump: (date: string) => void;
 }) {
-  const { role, email } = useApp();
+  const { role } = useApp();
+  const { email } = useViewer();
   const { sessions, addSessions } = useAcademics();
   const [tab, setTab] = useState(initial);
   const [roomId, setRoomId] = useState(rooms[0]?.id ?? "");

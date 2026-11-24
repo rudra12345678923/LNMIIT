@@ -3,6 +3,7 @@
 import clsx from "clsx";
 import { useMemo, useState } from "react";
 import { useApp } from "@/components/providers";
+import { useViewer } from "@/lib/viewer";
 import { addDays, parseYmd, syllabusTopics, today, useAcademics, ymd, type StudyLog } from "@/lib/academics";
 import { rollFromEmail, useClassrooms } from "@/lib/classrooms";
 import { Button, Chip, Empty, Field, Page, Stat, inputCls } from "@/components/ui";
@@ -93,7 +94,7 @@ export function ProgressPage() {
 }
 
 function FacultyProgress() {
-  const { email } = useApp();
+  const { email } = useViewer();
   const { classrooms } = useClassrooms();
   const { sessions, logs, ready } = useAcademics();
   const rooms = classrooms.filter((c) => c.owner === email);
@@ -235,7 +236,7 @@ function FacultyProgress() {
 }
 
 function StudentProgress() {
-  const { email } = useApp();
+  const { email } = useViewer();
   const { classrooms } = useClassrooms();
   const { sessions, logs, logStudy, ready } = useAcademics();
   const rooms = classrooms.filter((c) => c.members.some((m) => m.email === email));

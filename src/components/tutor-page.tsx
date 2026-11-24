@@ -4,6 +4,7 @@ import clsx from "clsx";
 import { ArrowUp, BookOpen, CheckCircle2, Loader2, MessageCircleQuestion, PencilLine, RotateCcw, Target, XCircle } from "lucide-react";
 import { useEffect, useMemo, useRef, useState } from "react";
 import { useApp } from "@/components/providers";
+import { useViewer } from "@/lib/viewer";
 import { rollFromEmail, timeAgo, useClassrooms } from "@/lib/classrooms";
 import { getCif, useCourses } from "@/lib/knowledge";
 import { today, useAcademics } from "@/lib/academics";
@@ -24,7 +25,7 @@ export function TutorPage() {
 // ---------------- student ----------------
 
 function StudentTutor() {
-  const { email } = useApp();
+  const { email } = useViewer();
   const { classrooms } = useClassrooms();
   const courses = useCourses();
   const mine = classrooms.filter((c) => c.courseCode && getCif(c.courseCode) && c.members.some((m) => m.email === email));
@@ -73,7 +74,7 @@ function AnswerBody({ d, compact }: { d: Pick<Doubt, "answer" | "topic" | "unit"
 }
 
 function Ask({ cif, room }: { cif: CIF; room?: Classroom }) {
-  const { email } = useApp();
+  const { email } = useViewer();
   const { doubts, addDoubt } = useTutor();
   const [q, setQ] = useState("");
   const [busy, setBusy] = useState(false);
@@ -157,7 +158,7 @@ function Ask({ cif, room }: { cif: CIF; room?: Classroom }) {
 }
 
 function Quiz({ cif, room }: { cif: CIF; room?: Classroom }) {
-  const { email } = useApp();
+  const { email } = useViewer();
   const { addAttempt, attempts } = useTutor();
   const { logStudy } = useAcademics();
   const [units, setUnits] = useState<string[]>([]);
@@ -287,7 +288,7 @@ function Quiz({ cif, room }: { cif: CIF; room?: Classroom }) {
 // ---------------- faculty ----------------
 
 function FacultyDoubts() {
-  const { email } = useApp();
+  const { email } = useViewer();
   const { classrooms } = useClassrooms();
   const { doubts, attempts, reviewDoubt, ready } = useTutor();
   const rooms = classrooms.filter((c) => c.owner === email && c.courseCode);

@@ -3,7 +3,7 @@
 import clsx from "clsx";
 import { AlertTriangle, BellRing, Check, Send, X } from "lucide-react";
 import { useState } from "react";
-import { useApp } from "@/components/providers";
+import { useViewer } from "@/lib/viewer";
 import { rollFromEmail, timeAgo, useClassrooms } from "@/lib/classrooms";
 import { useAttendance } from "@/lib/attendance";
 import { useEarlyWarning, type StudentRisk } from "@/lib/early-warning";
@@ -19,7 +19,7 @@ function draft(room: Classroom, s: StudentRisk) {
 }
 
 export function EarlyWarningPanel({ room }: { room: Classroom }) {
-  const { email } = useApp();
+  const { email } = useViewer();
   const { nudge, nudges } = useAttendance();
   const risks = useEarlyWarning(room).filter((r) => r.risk !== "OK");
   const [writing, setWriting] = useState<{ to: string; text: string } | null>(null);
@@ -77,7 +77,7 @@ export function EarlyWarningPanel({ room }: { room: Classroom }) {
 }
 
 export function NudgeBanner() {
-  const { email } = useApp();
+  const { email } = useViewer();
   const { classrooms } = useClassrooms();
   const { nudges, readNudges } = useAttendance();
   const mine = nudges.filter((n) => n.to === email && !n.read);

@@ -4,6 +4,7 @@ import Link from "next/link";
 import { useSearchParams } from "next/navigation";
 import { useEffect, useRef, useState } from "react";
 import { useApp } from "@/components/providers";
+import { useViewer } from "@/lib/viewer";
 import { useAttendance, type CheckInResult } from "@/lib/attendance";
 import { CheckInResultCard } from "@/components/attendance-page";
 
@@ -12,7 +13,8 @@ import { CheckInResultCard } from "@/components/attendance-page";
 
 export function CheckInPage() {
   const params = useSearchParams();
-  const { email, role } = useApp();
+  const { role } = useApp();
+  const { email } = useViewer();
   const { checkIn, ready } = useAttendance();
   const [result, setResult] = useState<CheckInResult | null>(null);
   const done = useRef(false);

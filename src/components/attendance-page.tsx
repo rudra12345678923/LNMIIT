@@ -5,6 +5,7 @@ import { CheckCircle2, Download, Maximize2, Minimize2, QrCode, Square, XCircle }
 import QRCode from "qrcode";
 import { useEffect, useMemo, useRef, useState } from "react";
 import { useApp } from "@/components/providers";
+import { useViewer } from "@/lib/viewer";
 import { fmtTime, parseYmd, today, useAcademics } from "@/lib/academics";
 import { rollFromEmail, useClassrooms } from "@/lib/classrooms";
 import { MIN_ATTENDANCE, SLOT_MS, attendanceFor, classesToRecover, slotAt, tokenFor, useAttendance, type AttendanceRecord, type CheckInResult } from "@/lib/attendance";
@@ -26,7 +27,7 @@ export function AttendancePage() {
 // ---------------- faculty ----------------
 
 function FacultyAttendance() {
-  const { email } = useApp();
+  const { email } = useViewer();
   const { classrooms } = useClassrooms();
   const { records, ready } = useAttendance();
   const rooms = classrooms.filter((c) => c.owner === email);
@@ -45,7 +46,7 @@ function FacultyAttendance() {
 }
 
 function StartPanel({ rooms }: { rooms: Classroom[] }) {
-  const { email } = useApp();
+  const { email } = useViewer();
   const { sessions } = useAcademics();
   const { open, records } = useAttendance();
   const ids = new Set(rooms.map((r) => r.id));
@@ -275,7 +276,7 @@ export function CheckInResultCard({ result }: { result: CheckInResult }) {
 }
 
 function StudentAttendance() {
-  const { email } = useApp();
+  const { email } = useViewer();
   const { classrooms } = useClassrooms();
   const { records, checkIn, ready } = useAttendance();
   const rooms = classrooms.filter((c) => c.members.some((m) => m.email === email));

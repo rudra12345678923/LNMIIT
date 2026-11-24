@@ -2,7 +2,7 @@
 
 import clsx from "clsx";
 import { CheckCircle2 } from "lucide-react";
-import { useApp } from "@/components/providers";
+import { useViewer } from "@/lib/viewer";
 import { useClassrooms } from "@/lib/classrooms";
 import { getCif } from "@/lib/knowledge";
 import { useAccreditation } from "@/lib/accreditation";
@@ -23,7 +23,7 @@ export function FeedbackPage() {
 }
 
 function Survey() {
-  const { email } = useApp();
+  const { email } = useViewer();
   const { classrooms } = useClassrooms();
   const obe = useAccreditation();
   const rooms = classrooms.filter((c) => c.courseCode && getCif(c.courseCode) && c.members.some((m) => m.email === email));
