@@ -5,6 +5,9 @@ import type { Role } from "@/lib/types";
 import { ClassroomsProvider } from "@/lib/classrooms";
 import { AcademicsProvider } from "@/lib/academics";
 import { MentoringProvider } from "@/lib/mentoring";
+import { AccreditationProvider } from "@/lib/accreditation";
+import { AttendanceProvider } from "@/lib/attendance";
+import { TutorProvider } from "@/lib/tutor";
 import { IntegrationsProvider } from "@/lib/integrations";
 import { ConnectorSync } from "@/lib/connections";
 import { KnowledgeProvider, type Knowledge } from "@/lib/knowledge";
@@ -86,12 +89,18 @@ export function Providers({ children, knowledge }: { children: React.ReactNode; 
       <KnowledgeProvider initial={knowledge}>
         <ClassroomsProvider>
           <AcademicsProvider>
-            <MentoringProvider>
-              <IntegrationsProvider>
-                <ConnectorSync />
-                {children}
-              </IntegrationsProvider>
-            </MentoringProvider>
+            <AttendanceProvider>
+              <AccreditationProvider>
+                <TutorProvider>
+                  <MentoringProvider>
+                    <IntegrationsProvider>
+                      <ConnectorSync />
+                      {children}
+                    </IntegrationsProvider>
+                  </MentoringProvider>
+                </TutorProvider>
+              </AccreditationProvider>
+            </AttendanceProvider>
           </AcademicsProvider>
         </ClassroomsProvider>
       </KnowledgeProvider>
